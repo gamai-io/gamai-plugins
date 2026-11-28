@@ -5,14 +5,15 @@ Portable, dependency-light plugins for AI agents: **policy evaluation**,
 MCP server, a CLI and a plain Python function, so it can run in Claude Code,
 opencode, Codex, Cursor, LangChain or a custom agent loop.
 
-> Status: `0.2.11`
+> Status: `0.2.12`
 >
-> 0.2.6 predates the RT5 fixes (a shell-metacharacter deny bypass and a package
-> reported `verified` while `node_modules`/`.git` were never hashed). New installs
-> resolve to 0.2.9; if you pinned `==0.2.6`, move to `>=0.2.9`. Yanking 0.2.6 is a
-> web action and the account login is currently blocked; it is not claimed here. — small, explicit about its limits, and hardened against the
-> failures found in an external-style audit. `protean` is a namespace sandbox,
-> not a VM and not a hardened multi-tenant boundary.
+> **`0.2.6` must not be used.** It predates the RT5 fixes (a shell-metacharacter deny
+> bypass, and a package reported `verified` while `node_modules`/`.git` were never
+> hashed). `pip install` already resolves to the newest release; if you pinned
+> `==0.2.6`, move to `>=0.2.12`. Yanking the old release is a PyPI **web** action and
+> has not been done yet — it is listed here as outstanding rather than as done.
+>
+> `protean` is a namespace sandbox, not a VM and not a hardened multi-tenant boundary.
 
 > **Start here if you are new:** [`gama-mandate`](https://pypi.org/project/gama-mandate/) — sign a business commitment, execute it once, prove it offline.
 > This package is one piece of the same stack: `gama-mandate` (commitments) · `gamai-trust` (verify claims) · `gamai-guard` (injection) · `gamai-plugins` (policy, sandbox, team) · `gama-l` (provable computation).
