@@ -48,15 +48,28 @@ def main():
     if 2 not in by_id or "tools" not in by_id[2].get("result", {}):
         print("FAIL tools/list", responses)
         return 1
-    if len(by_id[2]["result"]["tools"]) != 6:
-        print("FAIL tool count", by_id[2]["result"]["tools"])
+    tools = by_id[2]["result"]["tools"]
+    # A hardcoded count breaks every time a tool is added and proves nothing about the tools; check the
+    # shape and the core set instead, and print the count so a drift is visible in the log.
+    required = {"trust_managed_policy", "protean_run", "team_create"}
+    names = [t.get("name") for t in tools]
+    problems = [t.get("name") or "<unnamed>" for t in tools
+                if not t.get("description") or not isinstance(t.get("inputSchema"), dict)]
+    if len(set(names)) != len(names):
+        print("FAIL duplicate tool names", sorted(names))
+        return 1
+    if not required <= set(names):
+        print("FAIL missing core tools: %s (got %s)" % (sorted(required - set(names)), sorted(names)))
+        return 1
+    if problems:
+        print("FAIL tool without description or inputSchema:", problems)
         return 1
     call = by_id.get(3, {})
     text = (call.get("result", {}).get("content") or [{}])[0].get("text", "")
     if not text or not json.loads(text).get("ok"):
         print("FAIL tools/call", call)
         return 1
-    print("OK mcp responses=%d tools=6 unicode=ok" % len(responses))
+    print("OK mcp responses=%d tools=%d unicode=ok" % (len(responses), len(tools)))
     return 0
 
 
