@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.14 — 2026-11-29
+
+- Documentation only: one stack block, shared with the other packages, and `__version__` now matches `pyproject.toml` (it still said 0.2.11 in the 0.2.13 wheel). Also records that 0.2.6 was yanked on 2026-11-28, not left un-yanked.
+
 ## 0.2.11 — 2026-11-26
 - `protean verify-evidence --path FILE` (CLI and MCP) verifies every evidence
   line's HMAC; an edited line is reported with its 1-based index.
@@ -18,7 +22,8 @@
 
 ## 0.2.9 — 2026-11-26
 - Documentation only: the README no longer claims 0.2.6 is yanked. New installs
-  resolve to 0.2.9; yanking is a PyPI web action and the login is blocked.
+  resolved to 0.2.9 at the time; 0.2.6 was yanked later, once the PyPI login was
+  available again (2026-11-28).
 
 
 ## 0.2.8 — 2026-11-26
