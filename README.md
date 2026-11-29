@@ -24,13 +24,13 @@ Portable, dependency-light plugins for AI agents: **policy evaluation**,
 MCP server, a CLI and a plain Python function, so it can run in Claude Code,
 opencode, Codex, Cursor, LangChain or a custom agent loop.
 
-> Status: `0.2.12`
+> Status: `0.2.16` (this line is checked against `pyproject.toml` in CI)
 >
 > **`0.2.6` must not be used.** It predates the RT5 fixes (a shell-metacharacter deny
 > bypass, and a package reported `verified` while `node_modules`/`.git` were never
 > hashed). `pip install` already resolves to the newest release; if you pinned
-> `==0.2.6`, move to `>=0.2.12`. Yanking the old release is a PyPI **web** action and
-> has not been done yet — it is listed here as outstanding rather than as done.
+> `==0.2.6`, move to `>=0.2.14`. `0.2.6` **was yanked on PyPI on 2026-11-28**; earlier text said the
+> login was blocked, and this line replaces that claim.
 >
 > `protean` is a namespace sandbox, not a VM and not a hardened multi-tenant boundary.
 
@@ -92,12 +92,13 @@ Exit code is usable in CI: **0** = allow, **1** = deny (including fail-closed).
 }
 ```
 
-The server exposes six namespaced tools:
+The server exposes seven namespaced tools:
 
 ```text
 trust_managed_policy
 trust_marketplace_verify
 protean_run
+protean_verify-evidence
 team_create
 team_dispatch
 team_status

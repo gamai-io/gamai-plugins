@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.16 — 2026-11-29
+
+- **Three versions drifted apart in one release**: `pyproject.toml` 0.2.15, the README status line 0.2.12,
+  and the three `plugin.json` manifests 0.2.11. All now come from `pyproject.toml`, and a test fails on any
+  future drift (README line, manifests, module `__version__`).
+- README: **seven** namespaced tools, not six — `protean_verify-evidence` was missing from the list; a test
+  now asserts the list equals what `--selftest` reports.
+- README: `0.2.6` **was yanked on PyPI on 2026-11-28**; the text still said yanking was blocked.
+
 ## 0.2.14 — 2026-11-29
 
 - Documentation only: one stack block, shared with the other packages, and `__version__` now matches `pyproject.toml` (it still said 0.2.11 in the 0.2.13 wheel). Also records that 0.2.6 was yanked on 2026-11-28, not left un-yanked.
