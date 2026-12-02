@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "gamai-plugins"
-version = "0.2.16"
+version = "0.2.17"
 description = "Portable trust, sandbox and team plugins for AI agents (MCP + CLI)."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -24,6 +24,10 @@ classifiers = [
 Homepage = "https://github.com/gamai-io/gamai-plugins"
 Repository = "https://github.com/gamai-io/gamai-plugins"
 Issues = "https://github.com/gamai-io/gamai-plugins/issues"
+
+Writing = "https://dev.to/renatoschustdot"
+X = "https://x.com/gamai_io"
+Site = "https://gamai.io"
 
 [project.optional-dependencies]
 crypto = ["cryptography>=42"]

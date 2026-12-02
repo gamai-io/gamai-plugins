@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.17 — 2026-12-03
+
+- Metadata only: PyPI project links now include the writing (dev.to), X and the site.
+  No code change; numbers identical to 0.2.16. Published through the API-token workflow, so this
+  version carries no PEP 740 attestation; 0.2.16 remains the attested build.
+
 ## 0.2.16 — 2026-11-29
 
 - **Three versions drifted apart in one release**: `pyproject.toml` 0.2.15, the README status line 0.2.12,
