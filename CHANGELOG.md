@@ -5,6 +5,9 @@
 - Metadata only: PyPI project links now include the writing (dev.to), X and the site.
   No code change; numbers identical to 0.2.16. Published through the API-token workflow, so this
   version carries no PEP 740 attestation; 0.2.16 remains the attested build.
+- The version did drift anyway: `pyproject.toml` and `__version__` said 0.2.17 while the README status
+  line and the three `plugin.json` manifests still said 0.2.16, so `tests/test_versions.py` failed on
+  main. All five now say 0.2.17.
 
 ## 0.2.16 — 2026-11-29
 

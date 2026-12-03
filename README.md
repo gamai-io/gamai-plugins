@@ -24,7 +24,7 @@ Portable, dependency-light plugins for AI agents: **policy evaluation**,
 MCP server, a CLI and a plain Python function, so it can run in Claude Code,
 opencode, Codex, Cursor, LangChain or a custom agent loop.
 
-> Status: `0.2.16` (this line is checked against `pyproject.toml` in CI)
+> Status: `0.2.17` (this line is checked against `pyproject.toml` in CI)
 >
 > **`0.2.6` must not be used.** It predates the RT5 fixes (a shell-metacharacter deny
 > bypass, and a package reported `verified` while `node_modules`/`.git` were never
